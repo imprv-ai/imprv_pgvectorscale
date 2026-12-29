@@ -1,3 +1,8 @@
+## v0.0.5 - 2026-12-29
+(changes since v0.0.4)
+
+- fix: patch critical and high CVEs in the image (248b3ec)
+
 ## v0.0.4 - 2026-05-18
 (changes since v0.0.3)
 
